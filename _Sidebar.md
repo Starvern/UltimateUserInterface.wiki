@@ -1,5 +1,5 @@
 Plugin<br>
-<h4><a href="Creating a GUI">Creating a Gui</a></h4>
+<h3><a href="Creating a GUI">Creating a Gui</a></h3>
 
 API<br>
 <a href="For Developers">For Developers</a><br>
