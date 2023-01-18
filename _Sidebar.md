@@ -1,2 +1,2 @@
-<a href="Creating a GUI">Creating a Gui</a>
+<a href="Creating a GUI">Creating a Gui</a><br>
 <a href="For Developers">For Developers</a>
