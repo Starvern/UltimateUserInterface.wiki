@@ -1,1 +1,1 @@
-<a href="github.com/IIStarZ4/UltimateUserInterface">Creating a Gui</a>
+<a href="Creating a GUI">Creating a Gui</a>
