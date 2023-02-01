@@ -17,7 +17,7 @@ dependencies {
 The API provides an interface for getting and altering items, for example:
 
 ```
-GuiManager.getGui("example_menu").getItem("#").getItem().setMaterial(Material.AIR);
+GuiManager.getGui("example_menu").getAllItems("#").forEach(item -> item.getItem().setMaterial(Material.AIR));
 ```
 
-This code snippet will change all of the '#' item to air.
+This code snippet will change all of the '#' items to air.
