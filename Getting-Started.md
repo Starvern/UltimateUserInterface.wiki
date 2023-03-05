@@ -1,3 +1,5 @@
+[![](https://jitpack.io/v/IIStarZ4/UltimateUserInterface.svg)](https://jitpack.io/#IIStarZ4/UltimateUserInterface)
+
 # For developers
 UUI handles all GUIs by itself, meaning you can focus on creating logic without the clutter of GUI-management.
 
@@ -10,14 +12,23 @@ repositores {
 }
 
 dependencies {
-  compileOnly 'com.github.IIStarZ4:UltimateUserInterface:pre-release'
+  compileOnly 'com.github.IIStarZ4:UltimateUserInterface:{VERSION_HERE}'
 }
+```
+
+To get an instance of the API, you can use Bukkit services.
+
+```
+RegisteredServiceProvider<UUI> provider = Bukkit.getServicesManager().getRegistration(UUI.class);
+if (provider != null)
+    UUI api = provider.getProvider();
 ```
 
 The API provides an interface for getting and altering items, for example:
 
 ```
-GuiManager.getGui("example_menu").getAllItems("#").forEach(item -> item.getItem().setMaterial(Material.AIR));
+UUI api;
+api.getGuiManager().getGui("example_menu").getAllItems("#").forEach(item -> item.getItem().setMaterial(Material.AIR));
 ```
 
 This code snippet will change all of the '#' items to air.
