@@ -3,3 +3,4 @@
 
 <h1>API</h1>
 <h3><a href="Getting-Started">Getting Started</a></h3>
+<h3><a href="ItemUtility">The ItemUtility class</a></h3>
