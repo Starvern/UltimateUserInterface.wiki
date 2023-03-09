@@ -15,6 +15,24 @@ dependencies {
 }
 ```
 
+For `pom.xml`
+
+```
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+<dependencies>
+    <dependency>
+	<groupId>com.github.IIStarZ4</groupId>
+	<artifactId>UltimateUserInterface</artifactId>
+        <version>Tag</version>
+    </dependency>
+</dependencies>
+```
+
 To get an instance of the API, you can use Bukkit services.
 
 ```
