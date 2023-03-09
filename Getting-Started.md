@@ -1,6 +1,5 @@
 [![](https://jitpack.io/v/IIStarZ4/UltimateUserInterface.svg)](https://jitpack.io/#IIStarZ4/UltimateUserInterface)
 
-# For developers
 UUI handles all GUIs by itself, meaning you can focus on creating logic without the clutter of GUI-management.
 
 For `build.gradle`
