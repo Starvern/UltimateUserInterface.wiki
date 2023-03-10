@@ -45,7 +45,13 @@ The API provides an interface for getting and altering items, for example:
 
 ```
 UUI api;
-api.getGuiManager().getGui("example_menu").getAllItems("#").forEach(item -> item.getItem().setMaterial(Material.AIR));
+GuiManager manager = api.getGuiManager();
+Optional<Gui> guiOptional = manager.getGui("example_menu");
+if (guiOptional.isPresent())
+{
+    Gui gui = guiOptional.get();
+    gui.getAllItems("#").forEach(item -> item.getItem().setMaterial(Material.AIR));
+}
 ```
 
 This code snippet will change all of the '#' items to air.
