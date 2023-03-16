@@ -1,3 +1,5 @@
+**Note, This tutorial is outdated as of 0.4.0**
+
 # Creating a GUI
 Creating a GUI is really simple. Create a `<name>.yml` file, where `<name>` is the id for your interface.
 
