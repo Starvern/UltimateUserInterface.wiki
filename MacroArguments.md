@@ -1,0 +1,79 @@
+UUI Macro Arguments
+
+Close
+ - Closes the current open Gui for the Player.
+ - usage: [close]
+ - applies to: any
+ - actions on: any
+
+Command:
+ - Runs a command via the console, parsing any PlaceholderAPI placeholders.
+ - usage: [command] <command>
+ 	- argument <command>: the command to execute
+ - applies to: any
+ - actions on: any
+
+Last Page:
+ - Navigates to the previous GuiPage
+ - usage: [lastpage] <itemId>
+ 	- argument <itemId>: the id (ex: #) of the item to replace if no previous page is available. *Note: apply to open & click action type
+ - applies to: GuiItem
+ - actions on: any (item replacement), click (for page pagination)
+
+Next Page:
+ - Navigates to the next GuiPage
+ - usage: [nextpage] <itemId>
+ 	- argument <itemId>: the id (ex: #) of the item to replace if no next page is available. *Note: apply to open & click action type
+ - applies to: GuiItem
+ - actions on: any (item replacement), click (for page pagination)
+
+Message:
+ - Sends a message to the player
+ - usage: [message] <message>
+ 	- argument <message>: the message to send (supports color formatting)
+ - applies to: any
+ - actions on: any
+
+Papi (PlaceholderAPI):
+ - Parses any PlaceholderAPI placeholders within GuiItem display and action values.
+ - usage: [papi]
+ - applies to: GuiPage, GuiItem
+ - actions on: any
+
+Player Command:
+ - Forces the player to perform a command
+ - usage: [playercommand] <command>
+ 	- argument <command>: the command to execute
+ - applies to: any
+ - actions on: any
+
+Set Item:
+ - Copies all item properties to the designated item
+ - usage: [playercommand] <itemId>
+ 	- argument <itemId>: the id of the item to set to
+ - applies to: GuiItem
+ - actions on: any
+
+Static:
+ - Prevents an item from being moved or removed from the Gui
+ - usage: [static]
+ - applies to: GuiItem, GuiPage
+ - actions on: click, drag
+
+*Special Macros:
+
+Craft:
+ - Displays all recipes the player can currently craft with their materials *auto generates pages based on supplied pattern
+ - usage: [craft] <itemId> <noDataItemId>
+ 	- argument <itemId>: the item's id to replace with the list of items
+ 	- argument <noDataItemId>: the item to display if no recipes are found
+ - applies to: GuiPage
+ - actions on: any
+
+Player List:
+ - Displays all online players *Note: formats the item supplied to arguments with the player's details *auto generates pages based on supplied pattern
+ - usage: [playerlist] <itemId> <noDataItemId>
+ 	- argument <itemId>: the item's id to parse with the list of players
+ 	- argument <noDataItemId>: the item to display if the list of players doesn't cover all items supplied
+ - applies to: GuiPage
+ - actions on: any
