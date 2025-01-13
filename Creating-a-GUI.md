@@ -27,5 +27,50 @@ pattern:
   lore: []
 ```
 
-The pattern represents how the GUI will look in-game. Each row in the pattern corresponds to a row on the GUI, and each character to a slot in the GUI.
-By default, all of the GUI's will prevent the user from adding / removing items.
+The pattern represents how the GUI will look in-game. Each row in the pattern corresponds to a row on the GUI, and each character to a slot / item in the GUI.
+
+Each item may have have actions, which are Macros triggered upon an event.
+
+```
+title: "Flicker"
+
+# How often tick macros will fire.
+tick: 20
+
+page_one:
+  - '000000000'
+  - '000000000'
+  - '000000000'
+  - '000000000'
+  - '000000000'
+
+patterns:
+  - 'page_one'
+
+actions:
+  click:
+    - '[static]'
+  drag:
+    - '[static]'
+
+'0':
+  material: BEDROCK
+  actions:
+    tick:
+      - '[setitem] 1'
+
+'1':
+  material: DIAMOND
+  actions:
+    tick:
+      - '[setitem] 0'
+```
+
+Here is an example of a flicker interface. The items within the menu will change between BEDROCK and DIAMOND every second. The tick field at the top of the page will tell the plugin how often to call the actions related to tick. These items are also unable to be removed from the Gui due to the usage of the static macro in the Gui's actions field.
+
+The [setitem] Macro takes in one argument: the item to set to. This will copy all properties of the item to itself, including how it appears (ItemStack), and all of its actions, clearing any previous data. As you can see, this allows the items to cycle between one another.
+
+You may find a list of other actions here: https://github.com/Starvern/UltimateUserInterface/wiki/MacroArguments
+
+
+
