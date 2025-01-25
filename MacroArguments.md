@@ -1,5 +1,12 @@
 UUI Macro Arguments
 
+***
+
+| Column 1      | Column 2      |
+| ------------- | ------------- |
+| Cell 1, Row 1 | Cell 2, Row 1 |
+| Cell 1, Row 2 | Cell 1, Row 2 |
+
 Close
  - Closes the current open Gui for the Player.
  - usage: [close]
@@ -77,3 +84,4 @@ Player List:
  	- argument <noDataItemId>: the item to display if the list of players doesn't cover all items supplied
  - applies to: GuiPage
  - actions on: any
+***
