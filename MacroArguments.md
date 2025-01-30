@@ -30,6 +30,14 @@ Gui Management Macros
 | [setItem] (id) | Copies all information from the item | id: The id of the item to copy | GuiItem | Any |
 | [setProperty] (key) (value) | Sets the property | key: The key to set (start with page:: to set page properties)<br><br>value: The value to set| Any | Any |
 
+Condition Macros
+
+| Usage | Description | Arguments | Applies to | Actions On |
+| ---- | ----------- |-----------|------------|------------|
+| [checkPerm] (perm) (pass) (fail) | Checks if the player has permission, then calls an event | perm: The permission to check<br><br>pass: The event to call if the player has permission (default: checkPermPass)<br><br>fail: The event to call if the player doesn't have permission (default: checkPermFail) | Any | Any |
+| [nextPage] | Navigates to the next page of the Gui | | Any | Any |
+| [lastPage] | Navigates to the previous page of the Gui | | Any | Any |
+
 Last Page:
  - Navigates to the previous GuiPage
  - usage: [lastpage] <itemId>
