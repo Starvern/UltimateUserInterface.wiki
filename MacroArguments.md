@@ -2,6 +2,10 @@ UUI Macro Arguments
 
 ***
 
+| Name | Description | Usage | Arguments | Applies to | Actions On
+| ------------- | ------------- |
+| Close | Closes the Gui | [close] |  | Any | Any |
+
 Close
  - Closes the current open Gui for the Player.
  - usage: [close]
