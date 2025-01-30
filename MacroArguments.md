@@ -23,6 +23,15 @@ Page Navigation Macros
 | [nextPage] | Navigates to the next page of the Gui | | Any | Any |
 | [lastPage] | Navigates to the previous page of the Gui | | Any | Any |
 
+
+Page Navigation Macros
+
+| Usage | Description | Arguments | Applies to | Actions On |
+| ---- | ----------- |-----------|------------|------------|
+| [setPage] (page) | Opens the specified page of the Gui | page: The page # to go to | Any | Any |
+| [nextPage] | Navigates to the next page of the Gui | | Any | Any |
+| [lastPage] | Navigates to the previous page of the Gui | | Any | Any |
+
 Last Page:
  - Navigates to the previous GuiPage
  - usage: [lastpage] <itemId>
