@@ -5,7 +5,7 @@ UUI Macro Arguments
 | Name | Description | Arguments | Applies to | Actions On |
 | ---- | ----------- |-----------|------------|------------|
 | [close] | Closes the Gui | | Any | Any |
-| [command] <cmd> | Runs a command via console | cmd: The command to run | Any | Any |
+| [command] (cmd) | Runs a command via console | cmd: The command to run | Any | Any |
 
 
 Close
