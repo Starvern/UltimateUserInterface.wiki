@@ -1,8 +1,4 @@
-UUI Macro Arguments
-
-***
-
-Interaction Macros
+# Interaction Macros
 
 | Usage | Description | Arguments | Applies to | Actions On |
 | ---- | ----------- |-----------|------------|------------|
@@ -15,7 +11,7 @@ Interaction Macros
 | [message] (msg) | Sends a message to the player | msg: The message to send | Any | Any |
 | [callEvent] (eventId) | Calls a custom event | eventId: The custom event to call | Any | Any |
 
-Page Navigation Macros
+# Page Navigation Macros
 
 | Usage | Description | Arguments | Applies to | Actions On |
 | ---- | ----------- |-----------|------------|------------|
@@ -23,14 +19,14 @@ Page Navigation Macros
 | [nextPage] | Navigates to the next page of the Gui | | Any | Any |
 | [lastPage] | Navigates to the previous page of the Gui | | Any | Any |
 
-Gui Management Macros
+# Gui Management Macros
 
 | Usage | Description | Arguments | Applies to | Actions On |
 | ---- | ----------- |-----------|------------|------------|
 | [setItem] (id) | Copies all information from the item | id: The id of the item to copy | GuiItem | Any |
 | [setProperty] (key) (value) | Sets the property | key: The key to set (start with page:: to set page properties)<br><br>value: The value to set| Any | Any |
 
-Condition Macros
+# Condition Macros
 
 | Usage | Description | Arguments | Applies to | Actions On |
 | ---- | ----------- |-----------|------------|------------|
@@ -38,7 +34,7 @@ Condition Macros
 | [comparePlaceholderStr] (placeholder) (comparison) (value) (pass) (fail) | Compares a placeholder to a given value, then calls an event. | placeholder: The placeholder to compare (requires PlaceholderAPI)<br><br>comparison: The comparison to perform (equals, equalsIgnoreCase, startsWith, endsWith, !equals, !equalsIgnoreCase, !startsWith, !endsWith)<br><br>value: The value to compare against<br><br>pass: The event to call if the comparison passes (default: comparePlaceholderStrPass)<br><br>fail: The event to call if the comparison fails (default: comparePlaceholderStrFail) | Any | Any |
 | [comparePlaceholderNum] (placeholder) (comparison) (value) (pass) (fail) | Compares a placeholder to a given value (requires both to be numbers / double / int) | placeholder: The placeholder to compare (requires PlaceholderAPI)<br><br>comparison: The mathematical comparison to perform (<, <=, >, >=, ==, !=)<br><br>value: The value to compare against<br><br>pass: The event to call if the comparison passes<br><br>fail: The event to call if the comparison fails| Any | Any |
 
-Special Macros
+# Special Macros
 
 | Usage | Description | Arguments | Applies to | Actions On |
 | ---- | ----------- |-----------|------------|------------|
