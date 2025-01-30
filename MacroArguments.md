@@ -23,14 +23,12 @@ Page Navigation Macros
 | [nextPage] | Navigates to the next page of the Gui | | Any | Any |
 | [lastPage] | Navigates to the previous page of the Gui | | Any | Any |
 
-
-Page Navigation Macros
+Gui Management Macros
 
 | Usage | Description | Arguments | Applies to | Actions On |
 | ---- | ----------- |-----------|------------|------------|
-| [setPage] (page) | Opens the specified page of the Gui | page: The page # to go to | Any | Any |
-| [nextPage] | Navigates to the next page of the Gui | | Any | Any |
-| [lastPage] | Navigates to the previous page of the Gui | | Any | Any |
+| [setItem] (id) | Copies all information from the item | id: The id of the item to copy | GuiItem | Any |
+| [setProperty] (key) (value) | Sets the property | key: The key to set (start with page:: to set page properties) value: The value to set| Any | Any |
 
 Last Page:
  - Navigates to the previous GuiPage
