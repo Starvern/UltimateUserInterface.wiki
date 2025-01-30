@@ -2,11 +2,6 @@ UUI Macro Arguments
 
 ***
 
-| Column 1      | Column 2      |
-| ------------- | ------------- |
-| Cell 1, Row 1 | Cell 2, Row 1 |
-| Cell 1, Row 2 | Cell 1, Row 2 |
-
 Close
  - Closes the current open Gui for the Player.
  - usage: [close]
