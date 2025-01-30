@@ -5,11 +5,13 @@ UUI Macro Arguments
 | Usage | Description | Arguments | Applies to | Actions On |
 | ---- | ----------- |-----------|------------|------------|
 | [close] | Closes the Gui | | Any | Any |
-| [static] | Prevents an item from being removed / moved | | GuiPage, GuiItem | Drag, Click |
+| [static] | Prevents an item from being removed / moved | | Any | Drag, Click |
 | [close] | Closes the Gui | | Any | Any |
+| [update] | Updates the item(s), also parses placeholders | | Any | Any |
 | [command] (cmd) | Runs a command via console | cmd: The command to run | Any | Any |
 | [playerCommand] (cmd) | Forces the player to run a command | cmd: The command to run | Any | Any |
 | [message] (msg) | Sends a message to the player | msg: The message to send | Any | Any |
+| [callEvent] (eventId) | Calls a custom event ) | eventId: The custom event to call | Any | Any |
 
 Close
  - Closes the current open Gui for the Player.
