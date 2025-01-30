@@ -28,7 +28,7 @@ Gui Management Macros
 | Usage | Description | Arguments | Applies to | Actions On |
 | ---- | ----------- |-----------|------------|------------|
 | [setItem] (id) | Copies all information from the item | id: The id of the item to copy | GuiItem | Any |
-| [setProperty] (key) (value) | Sets the property | key: The key to set (start with page:: to set page properties)\value: The value to set| Any | Any |
+| [setProperty] (key) (value) | Sets the property | key: The key to set (start with page:: to set page properties)<br>value: The value to set| Any | Any |
 
 Last Page:
  - Navigates to the previous GuiPage
