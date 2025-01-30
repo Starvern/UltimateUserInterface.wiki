@@ -72,5 +72,18 @@ The [setitem] Macro takes in one argument: the item to set to. This will copy al
 
 You may find a list of other actions here: https://github.com/Starvern/UltimateUserInterface/wiki/MacroArguments
 
+# All Item Fields
 
-
+| Key           | Description      |
+| ------------- | ------------- |
+| name | The display name of the item. |
+| material | The material of the item. |
+| hdb | The HeadDatabase head to use if material is PLAYER_HEAD (plugin required). |
+| texture | The texture head to use if material is PLAYER_HEAD. |
+| player | The player to parse placeholders for. |
+| lore | The lore of the item. |
+| amount | The amount of the item. |
+| enchantments | The enchantments to put on the item. |
+| flags | The flags to put on the item. |
+| properties | The properties of the item. |
+| actions | The actions of the item. |
