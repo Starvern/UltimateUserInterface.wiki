@@ -2,6 +2,8 @@ UUI Macro Arguments
 
 ***
 
+Interaction Macros
+
 | Usage | Description | Arguments | Applies to | Actions On |
 | ---- | ----------- |-----------|------------|------------|
 | [close] | Closes the Gui | | Any | Any |
@@ -11,20 +13,15 @@ UUI Macro Arguments
 | [command] (cmd) | Runs a command via console | cmd: The command to run | Any | Any |
 | [playerCommand] (cmd) | Forces the player to run a command | cmd: The command to run | Any | Any |
 | [message] (msg) | Sends a message to the player | msg: The message to send | Any | Any |
-| [callEvent] (eventId) | Calls a custom event ) | eventId: The custom event to call | Any | Any |
+| [callEvent] (eventId) | Calls a custom event | eventId: The custom event to call | Any | Any |
 
-Close
- - Closes the current open Gui for the Player.
- - usage: [close]
- - applies to: any
- - actions on: any
+Page Navigation Macros
 
-Command:
- - Runs a command via the console, parsing any PlaceholderAPI placeholders.
- - usage: [command] <command>
- 	- argument <command>: the command to execute
- - applies to: any
- - actions on: any
+| Usage | Description | Arguments | Applies to | Actions On |
+| ---- | ----------- |-----------|------------|------------|
+| [setPage] (page) | Opens the specified page of the Gui | page: The page # to go to | Any | Any |
+| [nextPage] | Navigates to the next page of the Gui | | Any | Any |
+| [lastPage] | Navigates to the previous page of the Gui | | Any | Any |
 
 Last Page:
  - Navigates to the previous GuiPage
